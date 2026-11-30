@@ -1,51 +1,58 @@
 # DevShelf synchronization report
 
-- Generated: 2026-11-27T01:24:49.360Z
+- Generated: 2026-11-30T18:04:16.053Z
 - Source: https://github.com/EbookFoundation/free-programming-books (branch `main`)
-- Upstream commit: `20b8e06ef6acaf2c3c2886faa498984d90cb008e`
-- Previous commit: `53ea9c736e54178c7a4d64ea3a1c8fc51b185723`
+- Upstream commit: `6080ce86ad191d80d08f087e899024a399ea164e`
+- Previous commit: `20b8e06ef6acaf2c3c2886faa498984d90cb008e`
 - License of source catalog: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ## Changes since last sync
 
-- Added: 6
-- Updated: 1392
-- Removed: 2
+- Added: 14
+- Updated: 1541
+- Removed: 7
 
 ### Added (first entries)
-- Foundation Model Engineering
-- Foundations of Computer Vision
-- Programozás III.
-- Python Like You Mean It
-- Zero to Beginner Rust
-- 파운데이션 모델 엔지니어링
+- Anatomía de Tor
+- Anatomia di Tor
+- Anatomy of Tor
+- Descomplicando Kubernetes
+- Geocomputation with Python
+- Operating System in 1,000 Lines
+- Pensando Tkinter
+- Python ๑๐๑
 
 ### Updated (first entries)
+- ¡Aprende Haskell por el bien de todos! (source)
 - .NET Framework Notes for Professionals ()
-- "DYNAMIC LINKED LIBRARIES": Paradigms of the GPL license in contemporary software (source)
-- 《The Swift Programming Language》中文版 ()
-- 10 Keys to Great Landing Pages (source)
-- 2 ()
-- 2016 European Software Development Salary Survey (source)
-- 2016 Software Development Salary Survey (source)
-- 2D Game Development: From Zero To Hero (source)
+- «a2», ex «Appunti di informatica libera», ex «Appunti Linux» (source)
+- 《JavaScript 模式》 (source)
+- 《The Swift Programming Language》中文版 (source)
+- 100个gcc小技巧 (source)
+- 100个gdb小技巧 (source)
+- 153分钟学会 R (source)
 
 ### Removed (first entries)
-- Arduino programozási kézikönyv
-- Programozás III.
+- Descomplicando Kubernetes
+- Pensando Tkinter
+- Python ๑๐๑
+- โครงสร้างข้อมูลฉบับวาจาจาวา
+- แบบฝึกปฏิบัติฉบับวาจาจาวา
+- เริ่มเรียนเขียนโปรแกรม: ฉบับวาจาจาวา
+- เริ่มเรียนเขียนโปรแกรมฉบับวาจาจาวา
 
 ## Counts
 
 | Metric | Value |
 | --- | ---: |
-| Books | 4742 |
+| Books | 4749 |
 | Categories | 498 |
 | Languages | 46 |
 | Readable | 3 |
 | Source Files | 49 |
 | Duplicates Removed | 65 |
 | Invalid Urls Skipped | 0 |
-| New Since Last Sync | 6 |
+| New Since Last Sync | 14 |
 
 ## Source files
 
@@ -62,7 +69,7 @@
 | `free-programming-books-de.md` | 91 |
 | `free-programming-books-el.md` | 26 |
 | `free-programming-books-en.md` | 0 |
-| `free-programming-books-es.md` | 175 |
+| `free-programming-books-es.md` | 176 |
 | `free-programming-books-et.md` | 15 |
 | `free-programming-books-fa_IR.md` | 28 |
 | `free-programming-books-fi.md` | 27 |
@@ -72,10 +79,10 @@
 | `free-programming-books-hu.md` | 41 |
 | `free-programming-books-hy.md` | 0 |
 | `free-programming-books-id.md` | 94 |
-| `free-programming-books-it.md` | 95 |
+| `free-programming-books-it.md` | 96 |
 | `free-programming-books-ja.md` | 294 |
 | `free-programming-books-ko.md` | 81 |
-| `free-programming-books-langs.md` | 1657 |
+| `free-programming-books-langs.md` | 1658 |
 | `free-programming-books-lv.md` | 4 |
 | `free-programming-books-ml.md` | 4 |
 | `free-programming-books-my.md` | 19 |
@@ -85,11 +92,11 @@
 | `free-programming-books-pt_BR.md` | 180 |
 | `free-programming-books-pt_PT.md` | 8 |
 | `free-programming-books-ro.md` | 8 |
-| `free-programming-books-ru.md` | 244 |
+| `free-programming-books-ru.md` | 245 |
 | `free-programming-books-sk.md` | 5 |
 | `free-programming-books-sl.md` | 1 |
 | `free-programming-books-sr.md` | 11 |
-| `free-programming-books-subjects.md` | 853 |
+| `free-programming-books-subjects.md` | 855 |
 | `free-programming-books-sv.md` | 7 |
 | `free-programming-books-ta.md` | 26 |
 | `free-programming-books-te.md` | 5 |
@@ -99,7 +106,7 @@
 | `free-programming-books-ur.md` | 3 |
 | `free-programming-books-uz.md` | 2 |
 | `free-programming-books-vi.md` | 3 |
-| `free-programming-books-zh.md` | 382 |
+| `free-programming-books-zh.md` | 383 |
 
 ## Bundled reading content (explicit allowlist only)
 
