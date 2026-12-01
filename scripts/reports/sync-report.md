@@ -1,58 +1,48 @@
 # DevShelf synchronization report
 
-- Generated: 2026-11-30T18:04:16.053Z
+- Generated: 2026-12-01T13:43:35.749Z
 - Source: https://github.com/EbookFoundation/free-programming-books (branch `main`)
-- Upstream commit: `6080ce86ad191d80d08f087e899024a399ea164e`
-- Previous commit: `20b8e06ef6acaf2c3c2886faa498984d90cb008e`
+- Upstream commit: `2c2af89798f835f9e7564b62365b2747358dcdc1`
+- Previous commit: `6080ce86ad191d80d08f087e899024a399ea164e`
 - License of source catalog: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ## Changes since last sync
 
-- Added: 14
-- Updated: 1541
-- Removed: 7
+- Added: 2
+- Updated: 168
+- Removed: 3
 
 ### Added (first entries)
-- Anatomía de Tor
-- Anatomia di Tor
-- Anatomy of Tor
-- Descomplicando Kubernetes
-- Geocomputation with Python
-- Operating System in 1,000 Lines
-- Pensando Tkinter
-- Python ๑๐๑
+- C Tutorial by Masterprogramming.in \| Hindi
+- پایتون به پارسی
 
 ### Updated (first entries)
-- ¡Aprende Haskell por el bien de todos! (source)
 - .NET Framework Notes for Professionals ()
-- «a2», ex «Appunti di informatica libera», ex «Appunti Linux» (source)
-- 《JavaScript 模式》 (source)
-- 《The Swift Programming Language》中文版 (source)
-- 100个gcc小技巧 (source)
-- 100个gdb小技巧 (source)
-- 153分钟学会 R (source)
+- 《The Swift Programming Language》中文版 ()
+- 2 ()
+- ৫২ টি প্রোগ্রামিং সমস্যা ()
+- Android アプリのセキュア設計・セキュアコーディングガイド ()
+- Angular Docs ()
+- Angular Tutorial ()
+- AngularJS最佳实践和风格指南 ()
 
 ### Removed (first entries)
-- Descomplicando Kubernetes
-- Pensando Tkinter
-- Python ๑๐๑
-- โครงสร้างข้อมูลฉบับวาจาจาวา
-- แบบฝึกปฏิบัติฉบับวาจาจาวา
-- เริ่มเรียนเขียนโปรแกรม: ฉบับวาจาจาวา
-- เริ่มเรียนเขียนโปรแกรมฉบับวาจาจาวา
+- C Tutorial by Masterprogramming.in \| Hindi
+- آموزش جاوا از صفر
+- پایتون به پارسی
 
 ## Counts
 
 | Metric | Value |
 | --- | ---: |
-| Books | 4749 |
+| Books | 4748 |
 | Categories | 498 |
 | Languages | 46 |
 | Readable | 3 |
 | Source Files | 49 |
 | Duplicates Removed | 65 |
 | Invalid Urls Skipped | 0 |
-| New Since Last Sync | 14 |
+| New Since Last Sync | 2 |
 
 ## Source files
 
@@ -71,7 +61,7 @@
 | `free-programming-books-en.md` | 0 |
 | `free-programming-books-es.md` | 176 |
 | `free-programming-books-et.md` | 15 |
-| `free-programming-books-fa_IR.md` | 28 |
+| `free-programming-books-fa_IR.md` | 27 |
 | `free-programming-books-fi.md` | 27 |
 | `free-programming-books-fr.md` | 96 |
 | `free-programming-books-he.md` | 7 |

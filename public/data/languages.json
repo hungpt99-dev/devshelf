@@ -90,11 +90,6 @@
     "count": 27
   },
   {
-    "code": "fa_IR",
-    "name": "Persian",
-    "count": 27
-  },
-  {
     "code": "ar",
     "name": "Arabic",
     "count": 26
@@ -102,6 +97,11 @@
   {
     "code": "el",
     "name": "Greek",
+    "count": 26
+  },
+  {
+    "code": "fa_IR",
+    "name": "Persian",
     "count": 26
   },
   {
