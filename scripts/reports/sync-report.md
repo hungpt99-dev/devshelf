@@ -1,48 +1,59 @@
 # DevShelf synchronization report
 
-- Generated: 2026-12-01T13:43:35.749Z
+- Generated: 2026-12-03T19:14:04.833Z
 - Source: https://github.com/EbookFoundation/free-programming-books (branch `main`)
-- Upstream commit: `2c2af89798f835f9e7564b62365b2747358dcdc1`
-- Previous commit: `6080ce86ad191d80d08f087e899024a399ea164e`
+- Upstream commit: `1f0f0d2e34a634cf1051e72a8667ddb8c9b484ef`
+- Previous commit: `2c2af89798f835f9e7564b62365b2747358dcdc1`
 - License of source catalog: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ## Changes since last sync
 
-- Added: 2
-- Updated: 168
-- Removed: 3
+- Added: 13
+- Updated: 1897
+- Removed: 10
 
 ### Added (first entries)
-- C Tutorial by Masterprogramming.in \| Hindi
-- پایتون به پارسی
+- AI – From Token to Insight
+- Aprender Go: guía para programadores que ya saben programar
+- Groovy für Java-Entwickler
+- HTML In Urdu Complete Tutorial Learning Book
+- Il LaTex mediante esempi
+- Il piccolo libro di MongoDB
+- KI – vom Token zur Erkenntnis
+- Mathematics in Lean
 
 ### Updated (first entries)
+- ¡Aprende Haskell por el bien de todos! (source)
+- .NET documentation - Microsoft Docs (source)
+- .NET for Visual FoxPro Developers (source)
 - .NET Framework Notes for Professionals ()
+- .NET Framework Notes for Professionals (source)
+- .NET Performance Testing and Optimization - The Complete Guide (source)
+- "DYNAMIC LINKED LIBRARIES": Paradigms of the GPL license in contemporary software (source)
 - 《The Swift Programming Language》中文版 ()
-- 2 ()
-- ৫২ টি প্রোগ্রামিং সমস্যা ()
-- Android アプリのセキュア設計・セキュアコーディングガイド ()
-- Angular Docs ()
-- Angular Tutorial ()
-- AngularJS最佳实践和风格指南 ()
 
 ### Removed (first entries)
-- C Tutorial by Masterprogramming.in \| Hindi
-- آموزش جاوا از صفر
-- پایتون به پارسی
+- Data Science with Python
+- Groovy für Java-Entwickler
+- HTML In Urdu Complete Tutorial Learning Book
+- Il LaTex mediante esempi
+- Il piccolo libro di MongoDB
+- PHP
+- Praxiswissen Ruby On Rails
+- Rails Kochbuch
 
 ## Counts
 
 | Metric | Value |
 | --- | ---: |
-| Books | 4748 |
+| Books | 4751 |
 | Categories | 498 |
 | Languages | 46 |
 | Readable | 3 |
 | Source Files | 49 |
 | Duplicates Removed | 65 |
 | Invalid Urls Skipped | 0 |
-| New Since Last Sync | 2 |
+| New Since Last Sync | 13 |
 
 ## Source files
 
@@ -56,12 +67,12 @@
 | `free-programming-books-cs-cp.md` | 0 |
 | `free-programming-books-cs.md` | 40 |
 | `free-programming-books-da.md` | 8 |
-| `free-programming-books-de.md` | 91 |
+| `free-programming-books-de.md` | 92 |
 | `free-programming-books-el.md` | 26 |
 | `free-programming-books-en.md` | 0 |
-| `free-programming-books-es.md` | 176 |
+| `free-programming-books-es.md` | 177 |
 | `free-programming-books-et.md` | 15 |
-| `free-programming-books-fa_IR.md` | 27 |
+| `free-programming-books-fa_IR.md` | 28 |
 | `free-programming-books-fi.md` | 27 |
 | `free-programming-books-fr.md` | 96 |
 | `free-programming-books-he.md` | 7 |
@@ -71,8 +82,8 @@
 | `free-programming-books-id.md` | 94 |
 | `free-programming-books-it.md` | 96 |
 | `free-programming-books-ja.md` | 294 |
-| `free-programming-books-ko.md` | 81 |
-| `free-programming-books-langs.md` | 1658 |
+| `free-programming-books-ko.md` | 79 |
+| `free-programming-books-langs.md` | 1659 |
 | `free-programming-books-lv.md` | 4 |
 | `free-programming-books-ml.md` | 4 |
 | `free-programming-books-my.md` | 19 |
@@ -86,7 +97,7 @@
 | `free-programming-books-sk.md` | 5 |
 | `free-programming-books-sl.md` | 1 |
 | `free-programming-books-sr.md` | 11 |
-| `free-programming-books-subjects.md` | 855 |
+| `free-programming-books-subjects.md` | 856 |
 | `free-programming-books-sv.md` | 7 |
 | `free-programming-books-ta.md` | 26 |
 | `free-programming-books-te.md` | 5 |

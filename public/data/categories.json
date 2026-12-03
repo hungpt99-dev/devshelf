@@ -45,13 +45,13 @@
     "count": 101
   },
   {
-    "name": "R",
-    "slug": "c-f88f0b5a0543",
-    "count": 89
-  },
-  {
     "name": "Linux",
     "slug": "c-869ef1942177",
+    "count": 88
+  },
+  {
+    "name": "R",
+    "slug": "c-f88f0b5a0543",
     "count": 88
   },
   {
@@ -67,7 +67,7 @@
   {
     "name": "Go",
     "slug": "c-4a196298df86",
-    "count": 65
+    "count": 66
   },
   {
     "name": "0 - 言語非依存",
@@ -92,7 +92,7 @@
   {
     "name": "Rust",
     "slug": "c-fa0d0ccc17e9",
-    "count": 53
+    "count": 52
   },
   {
     "name": "Software Architecture",
@@ -140,14 +140,14 @@
     "count": 41
   },
   {
-    "name": "React",
-    "slug": "c-e1c812c51afb",
+    "name": "Artificial Intelligence",
+    "slug": "c-4cf10e0e7103",
     "count": 39
   },
   {
-    "name": "Artificial Intelligence",
-    "slug": "c-4cf10e0e7103",
-    "count": 38
+    "name": "React",
+    "slug": "c-e1c812c51afb",
+    "count": 39
   },
   {
     "name": "Version Control Systems",
@@ -220,11 +220,6 @@
     "count": 26
   },
   {
-    "name": "Data Science",
-    "slug": "c-60903c173594",
-    "count": 26
-  },
-  {
     "name": "Graphics Programming",
     "slug": "c-6381c9fb7c52",
     "count": 26
@@ -232,6 +227,11 @@
   {
     "name": "Algebra",
     "slug": "c-584f102a8cb2",
+    "count": 25
+  },
+  {
+    "name": "Data Science",
+    "slug": "c-60903c173594",
     "count": 25
   },
   {
@@ -315,6 +315,11 @@
     "count": 19
   },
   {
+    "name": "Cloud Computing",
+    "slug": "c-6b051dd10fb4",
+    "count": 19
+  },
+  {
     "name": "Laravel",
     "slug": "c-c5a1e89d9fac",
     "count": 19
@@ -332,11 +337,6 @@
   {
     "name": ".NET Framework",
     "slug": "c-c36b6e88a7a7",
-    "count": 18
-  },
-  {
-    "name": "Cloud Computing",
-    "slug": "c-6b051dd10fb4",
     "count": 18
   },
   {
@@ -925,6 +925,11 @@
     "count": 5
   },
   {
+    "name": "Unabhängig von der Programmiersprache",
+    "slug": "c-bdbdbeabf361",
+    "count": 5
+  },
+  {
     "name": "Visual Basic",
     "slug": "c-57248bf986e1",
     "count": 5
@@ -1082,11 +1087,6 @@
   {
     "name": "Spark",
     "slug": "c-37a2fa908abb",
-    "count": 4
-  },
-  {
-    "name": "Unabhängig von der Programmiersprache",
-    "slug": "c-bdbdbeabf361",
     "count": 4
   },
   {
@@ -1535,6 +1535,11 @@
     "count": 2
   },
   {
+    "name": "Lean",
+    "slug": "c-f1bee2c6a0bc",
+    "count": 2
+  },
+  {
     "name": "Lego Mindstorms",
     "slug": "c-8107b22a2a3a",
     "count": 2
@@ -1717,6 +1722,11 @@
   {
     "name": "ללא תלות בשפה",
     "slug": "c-5c9cb41c1a16",
+    "count": 2
+  },
+  {
+    "name": "رایانش ابری",
+    "slug": "c-f69f0b7f0334",
     "count": 2
   },
   {
@@ -2012,11 +2022,6 @@
   {
     "name": "LaTex",
     "slug": "c-c68e94345c71",
-    "count": 1
-  },
-  {
-    "name": "Lean",
-    "slug": "c-f1bee2c6a0bc",
     "count": 1
   },
   {
@@ -2437,11 +2442,6 @@
   {
     "name": "רשתות",
     "slug": "c-f2743d5154ca",
-    "count": 1
-  },
-  {
-    "name": "رایانش ابری",
-    "slug": "c-f69f0b7f0334",
     "count": 1
   },
   {

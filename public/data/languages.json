@@ -2,12 +2,12 @@
   {
     "code": "langs",
     "name": "English",
-    "count": 1636
+    "count": 1637
   },
   {
     "code": "subjects",
     "name": "English",
-    "count": 843
+    "count": 844
   },
   {
     "code": "zh",
@@ -32,7 +32,7 @@
   {
     "code": "es",
     "name": "Spanish",
-    "count": 176
+    "count": 177
   },
   {
     "code": "fr",
@@ -52,12 +52,12 @@
   {
     "code": "de",
     "name": "German",
-    "count": 91
+    "count": 92
   },
   {
     "code": "ko",
     "name": "Korean",
-    "count": 81
+    "count": 79
   },
   {
     "code": "pl",
@@ -90,6 +90,11 @@
     "count": 27
   },
   {
+    "code": "fa_IR",
+    "name": "Persian",
+    "count": 27
+  },
+  {
     "code": "ar",
     "name": "Arabic",
     "count": 26
@@ -97,11 +102,6 @@
   {
     "code": "el",
     "name": "Greek",
-    "count": 26
-  },
-  {
-    "code": "fa_IR",
-    "name": "Persian",
     "count": 26
   },
   {
