@@ -2,235 +2,241 @@
   "http://3monkeys.github.io/play.rules/": {
     "status": "ok",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:43:50.723Z",
+    "checkedAt": "2026-12-07T12:27:29.388Z",
     "consecutiveFailures": 0
   },
   "http://97cosas.com/programador/": {
     "status": "ok",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:43:53.148Z",
+    "checkedAt": "2026-12-07T12:27:31.752Z",
     "consecutiveFailures": 0
   },
   "http://abstract.ups.edu": {
     "status": "broken",
     "httpStatus": null,
-    "checkedAt": "2026-11-30T12:44:00.058Z",
-    "consecutiveFailures": 2
+    "checkedAt": "2026-12-07T12:27:38.160Z",
+    "consecutiveFailures": 3
   },
   "http://achmatim.net/2009/04/15/buku-gratis-pemrograman-web-dengan-php-dan-mysql/": {
     "status": "broken",
     "httpStatus": 404,
-    "checkedAt": "2026-11-30T12:44:12.929Z",
-    "consecutiveFailures": 2
+    "checkedAt": "2026-12-07T12:27:49.854Z",
+    "consecutiveFailures": 3
   },
   "http://acl.readthedocs.org/en/latest/": {
     "status": "redirected",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:44:13.646Z",
+    "checkedAt": "2026-12-07T12:27:50.729Z",
     "consecutiveFailures": 0
   },
   "http://adam.chlipala.net/cpdt/html/toc.html": {
     "status": "redirected",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:44:15.380Z",
+    "checkedAt": "2026-12-07T12:27:52.481Z",
     "consecutiveFailures": 0
   },
   "http://adaptivewebdesign.info/1st-edition/": {
     "status": "redirected",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:44:16.989Z",
+    "checkedAt": "2026-12-07T12:27:54.155Z",
     "consecutiveFailures": 0
   },
   "http://addyosmani.com/largescalejavascript/": {
     "status": "redirected",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:44:17.943Z",
+    "checkedAt": "2026-12-07T12:27:55.086Z",
     "consecutiveFailures": 0
   },
   "http://addyosmani.com/resources/essentialjsdesignpatterns/book/": {
     "status": "redirected",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:44:18.916Z",
+    "checkedAt": "2026-12-07T12:27:56.005Z",
     "consecutiveFailures": 0
   },
   "http://addyosmani.github.io/backbone-fundamentals/": {
     "status": "redirected",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:44:20.015Z",
+    "checkedAt": "2026-12-07T12:27:57.058Z",
     "consecutiveFailures": 0
   },
   "http://ade.web.elte.hu/wabp/index.html": {
     "status": "redirected",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:44:24.852Z",
+    "checkedAt": "2026-12-07T12:28:01.027Z",
     "consecutiveFailures": 0
   },
   "http://adv-r.had.co.nz": {
     "status": "ok",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:44:26.404Z",
+    "checkedAt": "2026-12-07T12:28:02.900Z",
     "consecutiveFailures": 0
   },
   "http://agiliq.com/books/djenofdjango/": {
     "status": "redirected",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:44:27.423Z",
+    "checkedAt": "2026-12-07T12:28:03.931Z",
     "consecutiveFailures": 0
   },
   "https://0xax.gitbooks.io/linux-insides/content/index.html": {
     "status": "broken",
     "httpStatus": 401,
-    "checkedAt": "2026-11-30T12:43:49.296Z",
-    "consecutiveFailures": 2
+    "checkedAt": "2026-12-07T12:27:27.400Z",
+    "consecutiveFailures": 3
+  },
+  "https://1000os.seiya.me/en": {
+    "status": "ok",
+    "httpStatus": 200,
+    "checkedAt": "2026-12-07T12:27:28.095Z",
+    "consecutiveFailures": 0
   },
   "https://10print.org": {
     "status": "ok",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:43:50.083Z",
+    "checkedAt": "2026-12-07T12:27:28.773Z",
     "consecutiveFailures": 0
   },
   "https://4programmers.net/C_sharp": {
     "status": "ok",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:43:51.632Z",
+    "checkedAt": "2026-12-07T12:27:30.325Z",
     "consecutiveFailures": 0
   },
   "https://8th713.github.io/LearnAngularJS": {
     "status": "redirected",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:43:52.397Z",
+    "checkedAt": "2026-12-07T12:27:31.061Z",
     "consecutiveFailures": 0
   },
   "https://9cguide.appspot.com": {
     "status": "ok",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:43:53.771Z",
+    "checkedAt": "2026-12-07T12:27:32.386Z",
     "consecutiveFailures": 0
   },
   "https://aaaaaashu.gitbooks.io/mac-dev-setup/content/": {
     "status": "broken",
     "httpStatus": 401,
-    "checkedAt": "2026-11-30T12:43:54.709Z",
-    "consecutiveFailures": 2
+    "checkedAt": "2026-12-07T12:27:33.172Z",
+    "consecutiveFailures": 3
   },
   "https://aaltodoc.aalto.fi/handle/123456789/6318": {
     "status": "ok",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:43:56.420Z",
+    "checkedAt": "2026-12-07T12:27:34.540Z",
     "consecutiveFailures": 0
   },
   "https://about.gitlab.com/handbook/": {
     "status": "redirected",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:43:57.322Z",
+    "checkedAt": "2026-12-07T12:27:35.319Z",
     "consecutiveFailures": 0
   },
   "https://abs.traduc.org/abs-fr/": {
     "status": "ok",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:43:58.452Z",
+    "checkedAt": "2026-12-07T12:27:36.569Z",
     "consecutiveFailures": 0
   },
   "https://abseil.io/resources/swe-book": {
     "status": "ok",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:43:59.315Z",
+    "checkedAt": "2026-12-07T12:27:37.324Z",
     "consecutiveFailures": 0
   },
   "https://academy.hsoub.com/files/10-دليل-إدارة-خواديم-أوبنتو/": {
     "status": "ok",
     "httpStatus": 202,
-    "checkedAt": "2026-11-30T12:44:01.064Z",
+    "checkedAt": "2026-12-07T12:27:39.068Z",
     "consecutiveFailures": 0
   },
   "https://academy.hsoub.com/files/13-نحو-فهم-أعمق-لتقنيات-html5/": {
     "status": "ok",
     "httpStatus": 202,
-    "checkedAt": "2026-11-30T12:44:02.069Z",
+    "checkedAt": "2026-12-07T12:27:39.947Z",
     "consecutiveFailures": 0
   },
   "https://academy.hsoub.com/files/14-التحريك-عبر-css/": {
     "status": "ok",
     "httpStatus": 202,
-    "checkedAt": "2026-11-30T12:44:03.058Z",
+    "checkedAt": "2026-12-07T12:27:40.783Z",
     "consecutiveFailures": 0
   },
   "https://academy.hsoub.com/files/15-البرمجة-بلغة-بايثون/": {
     "status": "ok",
     "httpStatus": 202,
-    "checkedAt": "2026-11-30T12:44:03.970Z",
+    "checkedAt": "2026-12-07T12:27:41.694Z",
     "consecutiveFailures": 0
   },
   "https://academy.hsoub.com/files/16-%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA-%D9%84%D9%84%D8%B9%D8%A7%D9%85%D9%84%D9%8A%D9%86-%D8%A8%D9%84%D8%BA%D8%A9-sql/": {
     "status": "ok",
     "httpStatus": 202,
-    "checkedAt": "2026-11-30T12:44:04.923Z",
+    "checkedAt": "2026-12-07T12:27:42.538Z",
     "consecutiveFailures": 0
   },
   "https://academy.hsoub.com/files/17-%D9%85%D8%AF%D8%AE%D9%84-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88%D8%AA%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D8%A2%D9%84%D8%A9/": {
     "status": "ok",
     "httpStatus": 202,
-    "checkedAt": "2026-11-30T12:44:05.909Z",
+    "checkedAt": "2026-12-07T12:27:43.469Z",
     "consecutiveFailures": 0
   },
   "https://academy.hsoub.com/files/18-%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%8A-%D8%A5%D9%84%D9%89-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-postgresql/": {
     "status": "ok",
     "httpStatus": 202,
-    "checkedAt": "2026-11-30T12:44:06.890Z",
+    "checkedAt": "2026-12-07T12:27:44.320Z",
     "consecutiveFailures": 0
   },
   "https://academy.hsoub.com/files/20-%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A/": {
     "status": "ok",
     "httpStatus": 202,
-    "checkedAt": "2026-11-30T12:44:07.887Z",
+    "checkedAt": "2026-12-07T12:27:45.172Z",
     "consecutiveFailures": 0
   },
   "https://academy.hsoub.com/files/22-أساسيات-إطار-العمل-vuejs/": {
     "status": "ok",
     "httpStatus": 202,
-    "checkedAt": "2026-11-30T12:44:08.803Z",
+    "checkedAt": "2026-12-07T12:27:46.109Z",
     "consecutiveFailures": 0
   },
   "https://academy.hsoub.com/files/24-أنظمة-التشغيل-للمبرمجين/": {
     "status": "ok",
     "httpStatus": 202,
-    "checkedAt": "2026-11-30T12:44:09.804Z",
+    "checkedAt": "2026-12-07T12:27:46.974Z",
     "consecutiveFailures": 0
   },
   "https://academy.hsoub.com/files/26-تصميم-قواعد-البيانات/": {
     "status": "ok",
     "httpStatus": 202,
-    "checkedAt": "2026-11-30T12:44:10.812Z",
+    "checkedAt": "2026-12-07T12:27:47.802Z",
     "consecutiveFailures": 0
   },
   "https://accelerated.amimetic.co.uk": {
     "status": "ok",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:44:11.824Z",
+    "checkedAt": "2026-12-07T12:27:48.664Z",
     "consecutiveFailures": 0
   },
   "https://acuity.press": {
     "status": "ok",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:44:14.623Z",
+    "checkedAt": "2026-12-07T12:27:51.647Z",
     "consecutiveFailures": 0
   },
   "https://adamschwartz.co/magic-of-css/": {
     "status": "ok",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:44:16.064Z",
+    "checkedAt": "2026-12-07T12:27:53.299Z",
     "consecutiveFailures": 0
   },
   "https://adityacse.weebly.com/uploads/2/4/0/7/24078687/data-structures.pdf": {
     "status": "ok",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:44:25.504Z",
+    "checkedAt": "2026-12-07T12:28:01.904Z",
     "consecutiveFailures": 0
   },
   "https://ahkscript.github.io/ahkbook/index.html": {
     "status": "ok",
     "httpStatus": 200,
-    "checkedAt": "2026-11-30T12:44:28.066Z",
+    "checkedAt": "2026-12-07T12:28:04.555Z",
     "consecutiveFailures": 0
   },
   "https://ai.stanford.edu/~nilsson/QAI/qai.pdf": {
