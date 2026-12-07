@@ -1,51 +1,51 @@
 # DevShelf synchronization report
 
-- Generated: 2026-12-07T05:45:32.230Z
+- Generated: 2026-12-07T18:10:20.687Z
 - Source: https://github.com/EbookFoundation/free-programming-books (branch `main`)
-- Upstream commit: `088fa531be93392bb78a15dcddaeb1da71edb79d`
-- Previous commit: `1f0f0d2e34a634cf1051e72a8667ddb8c9b484ef`
+- Upstream commit: `7b94cc927d12fe78327aae6e66ba7659317acf35`
+- Previous commit: `088fa531be93392bb78a15dcddaeb1da71edb79d`
 - License of source catalog: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ## Changes since last sync
 
-- Added: 2
-- Updated: 1189
-- Removed: 6
+- Added: 3
+- Updated: 246
+- Removed: 5
 
 ### Added (first entries)
-- Curs si Tutoriale JavaScript
-- تأمين الشبكات اللاسلكية للمستخدم المنزلي
+- GNU Emacs Lispリファレンスマニュアル
+- iOS OpenGL ES プログラミングガイド
+- プログラミング言語Standard ML入門
 
 ### Updated (first entries)
-- .NET documentation - Microsoft Docs (source)
-- .NET for Visual FoxPro Developers (source)
 - .NET Framework Notes for Professionals ()
-- .NET Framework Notes for Professionals (source)
-- .NET Performance Testing and Optimization - The Complete Guide (source)
 - 《The Swift Programming Language》中文版 ()
-- 100 (and counting) Laravel Quick Tips (source)
-- 100 Page Python Intro (source)
+- 2 ()
+- 2時間半で学ぶPerl (source)
+- ৫২ টি প্রোগ্রামিং সমস্যা ()
+- Android アプリのセキュア設計・セキュアコーディングガイド ()
+- Angular Docs (source)
+- Angular Docs ()
 
 ### Removed (first entries)
-- CSS Giriş
-- Curs si Tutoriale JavaScript
-- Fundamentos Estatísticos de Ciência dos Dados
-- Patterns.dev
-- PHPUnit
-- تأمين الشبكات اللاسلكية للمستخدم المنزلي
+- GNU Emacs Lispリファレンスマニュアル
+- iOS OpenGL ES プログラミングガイド
+- Mercurial: The Definitive Guide
+- プログラミング言語SML#解説
+- プログラミング言語Standard ML入門
 
 ## Counts
 
 | Metric | Value |
 | --- | ---: |
-| Books | 4747 |
+| Books | 4745 |
 | Categories | 498 |
 | Languages | 46 |
 | Readable | 3 |
 | Source Files | 49 |
 | Duplicates Removed | 64 |
 | Invalid Urls Skipped | 0 |
-| New Since Last Sync | 2 |
+| New Since Last Sync | 3 |
 
 ## Source files
 
@@ -73,7 +73,7 @@
 | `free-programming-books-hy.md` | 0 |
 | `free-programming-books-id.md` | 94 |
 | `free-programming-books-it.md` | 96 |
-| `free-programming-books-ja.md` | 294 |
+| `free-programming-books-ja.md` | 292 |
 | `free-programming-books-ko.md` | 79 |
 | `free-programming-books-langs.md` | 1657 |
 | `free-programming-books-lv.md` | 4 |

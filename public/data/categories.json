@@ -530,11 +530,6 @@
     "count": 11
   },
   {
-    "name": "Standard ML",
-    "slug": "c-095cdbf849cf",
-    "count": 11
-  },
-  {
     "name": "Yii",
     "slug": "c-19d182185638",
     "count": 11
@@ -552,6 +547,11 @@
   {
     "name": "React.js",
     "slug": "c-4c3682ff9406",
+    "count": 10
+  },
+  {
+    "name": "Standard ML",
+    "slug": "c-095cdbf849cf",
     "count": 10
   },
   {
@@ -1575,11 +1575,6 @@
     "count": 2
   },
   {
-    "name": "Mercurial",
-    "slug": "c-6c215c762857",
-    "count": 2
-  },
-  {
     "name": "Metapost",
     "slug": "c-32b15e165258",
     "count": 2
@@ -2042,6 +2037,11 @@
   {
     "name": "Matlab",
     "slug": "c-df7373bd473f",
+    "count": 1
+  },
+  {
+    "name": "Mercurial",
+    "slug": "c-6c215c762857",
     "count": 1
   },
   {
