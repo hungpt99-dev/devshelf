@@ -2,7 +2,7 @@
   {
     "name": "JavaScript",
     "slug": "c-3fd0c8e222de",
-    "count": 405
+    "count": 404
   },
   {
     "name": "Python",
@@ -17,7 +17,7 @@
   {
     "name": "PHP",
     "slug": "c-d6f35cfe76a0",
-    "count": 155
+    "count": 154
   },
   {
     "name": "Mathematics",
@@ -27,7 +27,7 @@
   {
     "name": "HTML and CSS",
     "slug": "c-0fe2225526b1",
-    "count": 134
+    "count": 133
   },
   {
     "name": "C",
@@ -52,7 +52,7 @@
   {
     "name": "R",
     "slug": "c-f88f0b5a0543",
-    "count": 88
+    "count": 87
   },
   {
     "name": "Misc",
@@ -147,7 +147,7 @@
   {
     "name": "React",
     "slug": "c-e1c812c51afb",
-    "count": 39
+    "count": 38
   },
   {
     "name": "Version Control Systems",

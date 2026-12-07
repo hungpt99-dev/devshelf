@@ -1,59 +1,51 @@
 # DevShelf synchronization report
 
-- Generated: 2026-12-03T19:14:04.833Z
+- Generated: 2026-12-07T05:45:32.230Z
 - Source: https://github.com/EbookFoundation/free-programming-books (branch `main`)
-- Upstream commit: `1f0f0d2e34a634cf1051e72a8667ddb8c9b484ef`
-- Previous commit: `2c2af89798f835f9e7564b62365b2747358dcdc1`
+- Upstream commit: `088fa531be93392bb78a15dcddaeb1da71edb79d`
+- Previous commit: `1f0f0d2e34a634cf1051e72a8667ddb8c9b484ef`
 - License of source catalog: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ## Changes since last sync
 
-- Added: 13
-- Updated: 1897
-- Removed: 10
+- Added: 2
+- Updated: 1189
+- Removed: 6
 
 ### Added (first entries)
-- AI – From Token to Insight
-- Aprender Go: guía para programadores que ya saben programar
-- Groovy für Java-Entwickler
-- HTML In Urdu Complete Tutorial Learning Book
-- Il LaTex mediante esempi
-- Il piccolo libro di MongoDB
-- KI – vom Token zur Erkenntnis
-- Mathematics in Lean
+- Curs si Tutoriale JavaScript
+- تأمين الشبكات اللاسلكية للمستخدم المنزلي
 
 ### Updated (first entries)
-- ¡Aprende Haskell por el bien de todos! (source)
 - .NET documentation - Microsoft Docs (source)
 - .NET for Visual FoxPro Developers (source)
 - .NET Framework Notes for Professionals ()
 - .NET Framework Notes for Professionals (source)
 - .NET Performance Testing and Optimization - The Complete Guide (source)
-- "DYNAMIC LINKED LIBRARIES": Paradigms of the GPL license in contemporary software (source)
 - 《The Swift Programming Language》中文版 ()
+- 100 (and counting) Laravel Quick Tips (source)
+- 100 Page Python Intro (source)
 
 ### Removed (first entries)
-- Data Science with Python
-- Groovy für Java-Entwickler
-- HTML In Urdu Complete Tutorial Learning Book
-- Il LaTex mediante esempi
-- Il piccolo libro di MongoDB
-- PHP
-- Praxiswissen Ruby On Rails
-- Rails Kochbuch
+- CSS Giriş
+- Curs si Tutoriale JavaScript
+- Fundamentos Estatísticos de Ciência dos Dados
+- Patterns.dev
+- PHPUnit
+- تأمين الشبكات اللاسلكية للمستخدم المنزلي
 
 ## Counts
 
 | Metric | Value |
 | --- | ---: |
-| Books | 4751 |
+| Books | 4747 |
 | Categories | 498 |
 | Languages | 46 |
 | Readable | 3 |
 | Source Files | 49 |
-| Duplicates Removed | 65 |
+| Duplicates Removed | 64 |
 | Invalid Urls Skipped | 0 |
-| New Since Last Sync | 13 |
+| New Since Last Sync | 2 |
 
 ## Source files
 
@@ -83,14 +75,14 @@
 | `free-programming-books-it.md` | 96 |
 | `free-programming-books-ja.md` | 294 |
 | `free-programming-books-ko.md` | 79 |
-| `free-programming-books-langs.md` | 1659 |
+| `free-programming-books-langs.md` | 1657 |
 | `free-programming-books-lv.md` | 4 |
 | `free-programming-books-ml.md` | 4 |
 | `free-programming-books-my.md` | 19 |
 | `free-programming-books-nl.md` | 11 |
 | `free-programming-books-no.md` | 3 |
 | `free-programming-books-pl.md` | 76 |
-| `free-programming-books-pt_BR.md` | 180 |
+| `free-programming-books-pt_BR.md` | 178 |
 | `free-programming-books-pt_PT.md` | 8 |
 | `free-programming-books-ro.md` | 8 |
 | `free-programming-books-ru.md` | 245 |
@@ -102,7 +94,7 @@
 | `free-programming-books-ta.md` | 26 |
 | `free-programming-books-te.md` | 5 |
 | `free-programming-books-th.md` | 13 |
-| `free-programming-books-tr.md` | 56 |
+| `free-programming-books-tr.md` | 55 |
 | `free-programming-books-uk.md` | 11 |
 | `free-programming-books-ur.md` | 3 |
 | `free-programming-books-uz.md` | 2 |
