@@ -1,38 +1,32 @@
 # DevShelf synchronization report
 
-- Generated: 2026-12-07T18:10:20.687Z
+- Generated: 2026-12-08T09:26:17.184Z
 - Source: https://github.com/EbookFoundation/free-programming-books (branch `main`)
-- Upstream commit: `7b94cc927d12fe78327aae6e66ba7659317acf35`
-- Previous commit: `088fa531be93392bb78a15dcddaeb1da71edb79d`
+- Upstream commit: `e65eaaacd194f34c6c9f6b4d7260d9889002ba05`
+- Previous commit: `7b94cc927d12fe78327aae6e66ba7659317acf35`
 - License of source catalog: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ## Changes since last sync
 
-- Added: 3
-- Updated: 246
-- Removed: 5
+- Added: 0
+- Updated: 148
+- Removed: 0
 
 ### Added (first entries)
-- GNU Emacs Lispリファレンスマニュアル
-- iOS OpenGL ES プログラミングガイド
-- プログラミング言語Standard ML入門
+- none
 
 ### Updated (first entries)
 - .NET Framework Notes for Professionals ()
 - 《The Swift Programming Language》中文版 ()
 - 2 ()
-- 2時間半で学ぶPerl (source)
 - ৫২ টি প্রোগ্রামিং সমস্যা ()
 - Android アプリのセキュア設計・セキュアコーディングガイド ()
-- Angular Docs (source)
 - Angular Docs ()
+- Angular Tutorial ()
+- AngularJS最佳实践和风格指南 ()
 
 ### Removed (first entries)
-- GNU Emacs Lispリファレンスマニュアル
-- iOS OpenGL ES プログラミングガイド
-- Mercurial: The Definitive Guide
-- プログラミング言語SML#解説
-- プログラミング言語Standard ML入門
+- none
 
 ## Counts
 
@@ -45,7 +39,7 @@
 | Source Files | 49 |
 | Duplicates Removed | 64 |
 | Invalid Urls Skipped | 0 |
-| New Since Last Sync | 3 |
+| New Since Last Sync | 0 |
 
 ## Source files
 
