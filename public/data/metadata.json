@@ -2,8 +2,8 @@
   "repository": "EbookFoundation/free-programming-books",
   "sourceUrl": "https://github.com/EbookFoundation/free-programming-books",
   "ref": "main",
-  "commit": "ea3ddd6db19fb96cbafe67fc3f8b189ae76cac8e",
-  "syncedAt": "2026-12-08T22:56:36.543Z",
+  "commit": "8d88edf57253a0ef5b336da2950734dac3cfd19b",
+  "syncedAt": "2026-12-10T02:09:55.028Z",
   "license": {
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
@@ -16,7 +16,7 @@
     "sourceFiles": 49,
     "duplicatesRemoved": 64,
     "invalidUrlsSkipped": 0,
-    "newSinceLastSync": 8
+    "newSinceLastSync": 0
   },
   "notes": [
     "All book records are derived from Markdown files in the EbookFoundation/free-programming-books repository.",

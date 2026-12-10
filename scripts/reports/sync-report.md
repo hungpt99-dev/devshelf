@@ -1,26 +1,19 @@
 # DevShelf synchronization report
 
-- Generated: 2026-12-08T22:56:36.543Z
+- Generated: 2026-12-10T02:09:55.028Z
 - Source: https://github.com/EbookFoundation/free-programming-books (branch `main`)
-- Upstream commit: `ea3ddd6db19fb96cbafe67fc3f8b189ae76cac8e`
-- Previous commit: `e65eaaacd194f34c6c9f6b4d7260d9889002ba05`
+- Upstream commit: `8d88edf57253a0ef5b336da2950734dac3cfd19b`
+- Previous commit: `ea3ddd6db19fb96cbafe67fc3f8b189ae76cac8e`
 - License of source catalog: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ## Changes since last sync
 
-- Added: 8
+- Added: 0
 - Updated: 148
-- Removed: 8
+- Removed: 0
 
 ### Added (first entries)
-- CoffeeScript基礎文法最速マスター
-- Communicating Sequential Processes
-- Neural Network Design (2nd Edition)
-- PROGRAM = PROOF
-- RubyMotion Tutorial: Ruby で iOS アプリを作ろう
-- お気楽 JavaScript プログラミング超入門
-- マンガで分かるLisp(Manga Guide to Lisp)
-- 頑健なJavaプログラムの書き方
+- none
 
 ### Updated (first entries)
 - .NET Framework Notes for Professionals ()
@@ -33,14 +26,7 @@
 - AngularJS最佳实践和风格指南 ()
 
 ### Removed (first entries)
-- CoffeeScript基礎文法最速マスター
-- Communicating Sequential Processes
-- Neural Network Design (2nd Edition)
-- PROGRAM = PROOF
-- RubyMotion Tutorial: Ruby で iOS アプリを作ろう
-- お気楽 JavaScript プログラミング超入門
-- マンガで分かるLisp(Manga Guide to Lisp)
-- 頑健なJavaプログラムの書き方
+- none
 
 ## Counts
 
@@ -53,7 +39,7 @@
 | Source Files | 49 |
 | Duplicates Removed | 64 |
 | Invalid Urls Skipped | 0 |
-| New Since Last Sync | 8 |
+| New Since Last Sync | 0 |
 
 ## Source files
 
